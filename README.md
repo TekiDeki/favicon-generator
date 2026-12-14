@@ -4,7 +4,7 @@ Generate favicons from images - no upload, no server.
 
 Or visit the live version: https://tekideki.github.io/favicon-generator/
 
-Source: https://github.com/TekiDeki/Favicon-Generator
+Source: https://github.com/TekiDeki/favicon-generator
 
 ## Features
 
